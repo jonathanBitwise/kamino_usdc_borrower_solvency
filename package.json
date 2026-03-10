@@ -1,0 +1,33 @@
+{
+  "name": "kamino-usdc-borrowers-analysis",
+  "version": "1.0.0",
+  "description": "Analyze aggregate solvency ratio of USDC borrowers on Kamino Finance",
+  "type": "module",
+  "scripts": {
+    "usdc-borrowers": "npx tsx usdc_borrowers_solvency.ts",
+    "start": "npm run usdc-borrowers"
+  },
+  "keywords": [
+    "kamino",
+    "solana",
+    "defi",
+    "lending",
+    "usdc",
+    "risk-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@kamino-finance/klend-sdk": "^7.3.20",
+    "@solana/kit": "^3.0.0",
+    "bn.js": "^5.2.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
